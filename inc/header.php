@@ -17,7 +17,7 @@
 </head>
 
 <body>
-    <nav class="navbar navbar-expand-lg navbar-light bg-light bg-gradient shadow bg-opacity-75 fixed-top">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light bg-gradient shadow-sm bg-opacity-50 fixed-top">
         <div class="container">
             <a class="navbar-brand fw-bold fs-4 text-white" href="#"><img src="assets/images/logo/logo.png" alt="ADEGO" srcset="" style="width: 60%"></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">

@@ -234,6 +234,83 @@
     </div>
 </section>
 
+<section class="py-5 mt-5 overflow-hidden latest-news-section">
+    <div class="container g-0">
+        <div class="text-center mb-5 py-4">
+            <h2 class="fw-bold display-5">
+                Latest News
+            </h2>
+            <p class="text-secondary small fs-5">
+                Stay updated with our latest activities and announcements
+            </p>
+        </div>
+
+        <div class="news-wrapper position-relative">
+
+            <div class="news-track d-flex align-items-stretch" id="newsTrack">
+                <?php
+                foreach ($news as $news_data) {
+                ?>
+                    <div class="news-card bg-white rounded-5 shadow-sm overflow-hidden mx-2 mx-md-3">
+                        <div class="row g-0 h-100">
+                            <div class="col-lg-7">
+                                <div class="p-4 p-lg-5 d-flex flex-column h-100">
+
+                                    <div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+
+                                        <span class="badge bg-primary px-3 py-2 rounded-pill fw-semibold">
+                                            <?= $news_data['type']; ?>
+                                        </span>
+
+                                        <div class="d-flex align-items-center text-secondary small">
+                                            <i class="bi bi-calendar3 me-2"></i>
+                                            <?= $news_data['date']; ?>
+                                        </div>
+
+                                        <div class="d-flex align-items-center text-secondary small">
+                                            <i class="bi bi-geo-alt me-2"></i>
+                                            <?= $news_data['place']; ?>
+                                        </div>
+
+                                    </div>
+
+                                    <h2 class="fw-bold news-title mb-4">
+                                        <?= $news_data['title']; ?>
+                                    </h2>
+
+                                    <p class="text-secondary news-desc mb-4">
+                                        <?= $news_data['description']; ?>
+                                    </p>
+
+                                    <!-- <div class="mt-auto">
+                                        <a href="<?= $news_data['link']; ?>"
+                                            class="btn btn-outline-primary rounded-pill px-4 py-2 fw-semibold">
+                                            Read More
+                                            <i class="bi bi-arrow-right ms-2"></i>
+                                        </a>
+                                    </div> -->
+                                </div>
+                            </div>
+
+                            <div class="col-lg-5">
+                                <div class="news-image h-100">
+                                    <img src="assets/images/news/<?= $news_data['image']; ?>"
+                                        alt="News Image"
+                                        class="w-100 h-100 object-fit-cover">
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                <?php
+                }
+                ?>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- Certificate Section -->
 <section class="bg-light rounded-5 shadow-sm py-md-5 py-4 certificate-section">
     <div class="container mt-4">
@@ -364,3 +441,15 @@
 </section>
 
 <?php require_once 'inc/footer.php' ?>
+
+<script>
+    const track = document.getElementById("newsTrack");
+
+    track.addEventListener("mouseenter", () => {
+        track.style.animationPlayState = "paused";
+    });
+
+    track.addEventListener("mouseleave", () => {
+        track.style.animationPlayState = "running";
+    });
+</script>

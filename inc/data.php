@@ -127,3 +127,24 @@ $certificates = [
         'desciption' => ''
     ]
 ];
+
+$news = [
+    [
+        'date' => "28-04-2026",
+        "type" => "Placement Drive",
+        'place' => "DSPMU Ranchi",
+        'title' => "6 Students Selected in Placement Drive at DSPMU",
+        'description' => "Dr. Shyama Prasad Mukherjee University successfully conducted a placement drive where 6 students were selected for trainee positions. Selected candidates will receive salary along with facilities such as accommodation, insurance, food, and safety equipment. The placement drive was organized under the guidance of the university placement and training cell.",
+        'image' => "dspmu_placement.jpeg",
+        'link' => "javascript:void(0)"
+    ],
+    [
+        'date' => "28-04-2026",
+        "type" => "Placement Drive",
+        'place' => "DSPMU Ranchi",
+        'title' => "DSPMU Ranchi में प्लेसमेंट: बॉटनी के 6 छात्र चयनित",
+        'description' => "डॉ. श्यामा प्रसाद मुखर्जी विश्वविद्यालय (डीएसपीएमयू) में आयोजित प्लेसमेंट ड्राइव सफल रहा। इस अभियान के तहत बॉटनी विषय के 6 छात्रों का चयन किया गया। चयनित छात्रों को वेतन के साथ बीमा, आवास, भोजन और अन्य सुविधाएं भी प्रदान की जाएंगी।",
+        'image' => "dspmu_placement_del.jpg",
+        'link' => "javascript:void(0)"
+    ],
+];

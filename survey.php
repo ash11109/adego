@@ -1,489 +1,391 @@
-<?php require_once 'inc/header.php' ?>
+<?php
+$page_title = 'Surveying & Drone Mapping | Adego Communication Pvt Ltd';
+$page_description = 'Topographic, Cadastral, Route, Utility, DGPS Control, Engineering, and 1cm/px UAV Drone Surveys for mining, infrastructure, and land management across India.';
+require_once 'inc/header.php';
+?>
 
-<section class="container py-5 mt-5">
-
-    <div class="container mt-5 rounded px-4 shadow mb-5 py-4">
-        <div class="row justify-content-center  animated animatedFadeInUp fadeInUp">
-            <div class="col-md-8">
-                <div class="text-center">
-                    <span class="text-muted">We offer</span>
-                    <h1 class="display-5 fw-bold">Survey</h1>
-                    <p class="lead">under Products and Services</p>
-                </div>
-            </div>
+<!-- Page Banner -->
+<section class="page-banner text-center">
+    <div class="container">
+        <div class="breadcrumb-banner">
+            <a href="index.php">Home</a> <span>/</span> <span>Services</span> <span>/</span> <span>Surveying</span>
         </div>
-    </div>
-
-    <div class="row mt-5">
         <div>
-            <div class="row align-items-center  animated animatedFadeInUp fadeInUp">
-                <div class="col-md-8">
-                    <h3 class="fw-bold text-primary py-3">Surveying</h3>
-                    <div class="text-muted text-center text-md-start">
-                        <p style="text-align:left;">Surveying is the most essential part of planning. It is the primary and most effective method of Data Collection. We offer number of surveys which include Topographic Surveys, Cadastral Surveys, Route Surveys, Utility Surveys, Urban Planning/Property Surveys, DGPS Control Surveys and Engineering Surveys. We have latest technology and the team of survey expertise to accurately determining the two dimensional as well as three-dimensional positions of points and the distances and angles between them.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class=""><img class="img-fluid rounded-3 w-100" src="assets/images/services/s1.jpg"></div>
-                </div>
-            </div>
-            <div class="col-md-12 mt-5  animated animatedFadeInUp fadeInUp">
-                <div class="text-muted text-center text-md-start">
-                    <p style="text-align:left;">ADEGO is a complete end-to-end drone data collection provider. We collect, analyze, and distribute aerial data quickly and more cost-effectively than ever before.</p>
-                </div>
-                <div class="text-muted text-center text-md-start">
-                    <p style="text-align:left;">At 1cm / pixel resolution, our drone surveying deliverables lead the industry in precision. Turn-around time can be as short as a few hours. Whether the project is a 100 mile pipeline inspection, mining volume calculation, or a vegetation / crop diagnosis our team can quickly and safely provide a UAV survey at a never before seen price-point.</p>
-                </div>
-            </div>
+            <span class="page-banner-eyebrow">Products &amp; Services</span>
         </div>
+        <h1 class="mb-3">Surveying &amp; Drone Mapping</h1>
+        <p class="lead">High-precision Topographic, Cadastral, Utility, DGPS, and End-to-End UAV Drone Data Collection.</p>
     </div>
+</section>
 
-    <div class="mt-5 animated animatedFadeInUp fadeInUp">
-        <div class="row align-items-center mt-4">
-            <div class="col-md-12">
-                <div class=""><img class="img-fluid rounded-3 w-100" src="assets/images/services/s8.jpg"></div>
+<!-- Survey Overview -->
+<section class="py-5">
+    <div class="container py-3">
+        <div class="row g-5 align-items-center animatedFadeInUp">
+            <div class="col-lg-7">
+                <span class="section-eyebrow">Precision Data Collection</span>
+                <h2 class="section-heading mb-3">Comprehensive Surveying Solutions</h2>
+                <p class="text-secondary mb-3">
+                    Surveying is the most essential foundation of engineering planning and the primary, most effective method of spatial data collection. We offer Topographic Surveys, Cadastral Surveys, Route Surveys, Utility Surveys, Urban Planning &amp; Property Surveys, DGPS Control Surveys, and Engineering Surveys. Equipped with modern instrumentation and seasoned survey specialists, we accurately determine 2D and 3D point coordinates, distances, and elevations.
+                </p>
+                <p class="text-muted mb-3">
+                    ADEGO is a complete end-to-end drone data collection provider. We collect, analyze, and deliver aerial spatial data faster and more cost-effectively than traditional ground methods.
+                </p>
+                <p class="text-muted mb-0">
+                    At <strong>1 cm / pixel</strong> resolution, our drone surveying deliverables lead the industry in precision with turn-around times as short as a few hours—whether for a 100-mile pipeline inspection, mining volumetric calculation, or vegetation and crop diagnostics.
+                </p>
             </div>
-        </div>
-    </div>
-
-    <div class="row">
-        <h3 class="fw-bold text-primary py-3">Benefits of using drones in mining</h3>
-        <div class="col-md-4  animated animatedFadeInUp fadeInUp mt-3">
-            <h5>Faster and easily-repeatable surveys at low cost </h5>
-            <div class="text-muted text-center text-md-start">
-                <p style="text-align:left;">Capturing data with a drone is up to 30
-                    times faster than with traditional land based methods and does not require the
-                    presence of a surveyor on site. You can
-                    easily collect the data yourself and at a
-                    frequency best suited to your site for
-                    rapid data turn -around. Changes
-                    between two surveys can be tracked and
-                    highlighted automatically. In the long
-                    term, the costs of surveying and
-                    monitoring are substantially reduced. </p>
-            </div>
-            <span class="text-warning fw-bold display-5 mt-3">30 x</span>
-            <p class="fs-5 animated animatedFadeInUp fadeInUp">faster data collection</p>
-        </div>
-        <div class="col-md-4  animated animatedFadeInUp fadeInUp mt-3">
-            <h5>Improving worker and site-safety management</h5>
-            <div class="col-md-12  animated animatedFadeInUp fadeInUp">
-                <div class="text-muted text-center text-md-start">
-                    <p style="text-align:left;">Drones allow you to survey parts of the
-                        mine or quarry that are normally difficult
-                        to access with traditional surveying
-                        equipment. This eliminates the hazards
-                        employees typically face while walking
-                        through dangerous zones, navigating
-                        active sites or climbing onto stockpiles. All
-                        this without disrupting the flow of
-                        operations and movement of machinery. </p>
-                </div>
-                <span class="text-success fw-bold display-5 mt-3">100%</span>
-                <p class="fs-5 animated animatedFadeInUp fadeInUp">safe surveying operations on site</p>
-            </div>
-        </div>
-        <div class="col-md-4  animated animatedFadeInUp fadeInUp mt-3">
-            <h5>Highly accurate measurements</h5>
-            <div class="col-md-12  animated animatedFadeInUp fadeInUp">
-                <div class="text-muted text-center text-md-start">
-                    <p style="text-align:left;">By providing thousands of data points for one stockpile, drone surveys are far
-                        more accurate than surveying with total stations. All surface unevenness and
-                        undulations are identified. The surveys make it possible to reduce the deviation in
-                        stockpile volume calculations, to generate improved base files for stockpiling, and
-                        to produce more accurate financial statements and regulatory checks. </p>
+            <div class="col-lg-5">
+                <div class="modern-card p-2">
+                    <img class="img-fluid rounded-4 w-100" src="assets/images/services/s1.jpg" alt="ADEGO Surveying Operations">
                 </div>
             </div>
         </div>
-    </div>
 
-    <div class="mt-5 animated animatedFadeInUp fadeInUp mt-5">
-        <div class="row align-items-center mt-4">
-            <div class="col-md-12">
-                <div class=""><img class="img-fluid rounded-3 w-100" src="assets/images/services/s9.jpg"></div>
-            </div>
-        </div>
-    </div>
-
-    <div class="row animated animatedFadeInUp fadeInUp mt-5">
-        <h3 class="fw-bold text-primary py-3">Applications in mining</h3>
-        <div class="col-md-8  animated animatedFadeInUp fadeInUp mt-3">
-            <h5>Stockpile inventory and management</h5>
-            <div class="text-muted text-center text-md-start">
-                <p style="text-align:left;">Since stockpiles are by nature irregular in shape and exhibiting
-                    craters, it is difficult to estimate their volume with great precision
-                    using traditional instruments such as ground-based measurements.
-                    These slow and costly methods also prohibit frequent surveys and
-                    can even threaten the surveyor’s safety climbing up and down the
-                    stockpiles or working in the middle of the machinery.</p>
-            </div>
-        </div>
-        <div class="col-md-4  animated animatedFadeInUp fadeInUp mt-3">
-            <div class="text-muted text-center text-md-start">
-                <figure>
-                    <img class="img-fluid rounded-3 w-100" src="assets/images/services/s10.jpg">
-                    <figcaption class="text-muted text-center mt-1" style="font-size:10px;">The cut, fill, net volume and area are instantly
-                        calculated once a shape is drawn over a stockpile, a
-                        trench or any other voluminous areas. </figcaption>
-                </figure>
-            </div>
-        </div>
-        <div class="col-md-8  animated animatedFadeInUp fadeInUp mt-3">
-            <h5>More and better data with drones survey</h5>
-            <div class="col-md-12  animated animatedFadeInUp fadeInUp">
-                <div class="text-muted text-center text-md-start">
-                    <p style="text-align:left;">The drone aerial images can be used to generate a point cloud,
-                        digital surface model, digital terrain model and a 3D reconstruction
-                        of the site, including its stockpiles. As the point cloud contains
-                        several thousand data points, very accurate volume calculations
-                        can now be performed easily. You can now calculate the value of
-                        stockpiles for monthly reconciliations or year-end audits with high
-                        accuracy and thus improve the consistency of the inventory reports
-                        in the company’s balance sheet. You can also validate the amount
-                        of material moved by subcontractors as the drone results and
-                        postprocessing hardware are unbiased.</p>
-                </div>
-            </div>
-        </div>
-        <div class="col-md-4 animated animatedFadeInUp fadeInUp mt-3">
-            <div class="text-muted text-center text-md-start">
-                <figure>
-                    <img class="img-fluid rounded-3 w-100" src="assets/images/services/s11.jpg">
-                    <figcaption class="text-muted text-center mt-1" style="font-size:10px;">Multiple volumes can be measured at the same
-                        time. All measures can be exported in PDF
-                        reports.</figcaption>
-                </figure>
-            </div>
-        </div>
-        <div class="col-md-12  animated animatedFadeInUp fadeInUp mt-3">
-            <h5>More frequent data for monthly or weekly management </h5>
-            <div class="col-md-12  animated animatedFadeInUp fadeInUp">
-                <div class="text-muted text-center text-md-start">
-                    <p style="text-align:left;">Given the speed at which inventory surveys can be conducted,
-                        frequent data collection is becoming cost-effective; be it weekly,
-                        monthly or quarterly. You can fly your site as often as you like. You
-                        do not need to wait for a semi-annual aerial survey. With these
-                        regular data collections, you improve inventory and operational
-                        management, while eliminating the risks associated with the
-                        surveyors working physically on the site.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="row animated animatedFadeInUp fadeInUp mt-5">
-        <h3 class="fw-bold text-primary py-3">Efficient, Accurate and Safe Data Capture</h3>
-        <div class="col-md-8  animated animatedFadeInUp fadeInUp mt-3">
-            <div class="text-muted text-center text-md-start">
-                <p style="text-align:left;">Mining operators who adopt
-                    drone technology quickly realize
-                    the significant added value it
-                    brings to their industry.</p>
-                <p style="text-align:left;">Namely, it improves the overall
-                    efficiency of large mine site and
-                    quarry management by
-                    providing accurate and
-                    comprehensive data of site
-                    conditions in a very short time.
-                    It also supports better
-                    coordination among teams
-                    onsite and internationally,
-                    offering dynamic oversight of all
-                    operations.</p>
-                <p style="text-align:left;">Above all, this data can be safely
-                    produced by on-site workers
-                    with minimal surveying
-                    experience at a fraction of the
-                    cost of traditional survey
-                    methods.</p>
-            </div>
-        </div>
-        <div class="col-md-4  animated animatedFadeInUp fadeInUp mt-3">
-            <div class="text-muted text-center text-md-start">
-                <figure>
-                    <img class="img-fluid rounded-3 w-100" src="assets/images/services/s12.jpg">
-                    <figcaption class="text-muted text-center mt-1" style="font-size:10px;">Drone data provides more precise volumetric measurements than
-                        traditional surveying methods, such as ground-based GNSS. This allows
-                        better valuation of stockpiles.
-                    </figcaption>
-                </figure>
-            </div>
-        </div>
-    </div>
-
-    <div class="row animated animatedFadeInUp fadeInUp mt-5">
-        <div class="col-md-12 animated animatedFadeInUp fadeInUp mt-3">
-            <div class="text-muted text-center text-md-start">
-                <p style="text-align:left;">By using a drone, you produce easily and inexpensively images, 3D reconstructions and surface models for areas
-                    that are to be blasted or drilled.</p>
-                <p style="text-align:left;">These models are used to accurately analyze the area to be drilled and to calculate the volume to be extracted.
-                    These precise estimates will allow you to better manage resources such as the number of trucks needed. A
-                    comparison against surveys taken before and after the blasting will allow volumes to be calculated more accurately.
-                    This improves planning for future blasts, cutting the cost of explosives, time on site and drilling. </p>
-                <p style="text-align:left;">Workers’ safety is a priority on mine sites and in quarries due to their ever-changing nature. With the highresolution images from drones, you can inspect otherwise difficult-to-access or high-traffic areas of the site,
-                    without endangering yourself our any workers.
-                    Aerial images provided regularly by drones also help planners ensure that mine features, such as slopes, tailings
-                    dams, berm heights or safety rocks, meet safety standards and are not about to become a hazard. </p>
-            </div>
-        </div>
-        <div class="col-md-12 row animated animatedFadeInUp fadeInUp mt-5">
-            <div class="col-md-6  animated animatedFadeInUp fadeInUp">
-                <div class="text-muted text-center text-md-start">
-                    <figure>
-                        <img class="img-fluid rounded-3 w-100" src="assets/images/services/s13.jpg">
-                        <figcaption class="text-muted text-center mt-2 fw-bold" style="font-size:14px;">Assessment before and after drilling or blasting
-                        </figcaption>
-                    </figure>
-                </div>
-            </div>
-            <div class="col-md-6  animated animatedFadeInUp fadeInUp">
-                <div class="text-muted text-center text-md-start">
-                    <figure>
-                        <img class="img-fluid rounded-3 w-100" src="assets/images/services/s14.jpg">
-                        <figcaption class="text-muted text-center mt-2 fw-bold" style="font-size:14px;">Assessment before and after drilling or blasting
-                        </figcaption>
-                    </figure>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="row animated animatedFadeInUp fadeInUp mt-5">
-        <h3 class="fw-bold text-primary py-3">Data Outputs</h3>
-        <div>
-            <div class="col-md-12  animated animatedFadeInUp fadeInUp mt-3">
-                <div class="text-muted text-center text-md-start">
-                    <p style="text-align:left;">The data outputs of ADEGO are post-processing software agnostic, therefore compatible
-                        with any post-processing solutions and existing workflows. </p>
-                </div>
-            </div>
-            <div class="col-md-12 row animated animatedFadeInUp fadeInUp mt-2">
-                <div class="col-md-6  animated animatedFadeInUp fadeInUp">
-                    <div class="text-muted text-center text-md-start">
-                        <figure>
-                            <img class="img-fluid rounded-3 w-100" src="assets/images/services/s15.jpg">
-                            <figcaption class="text-muted text-center mt-2 fw-bold" style="font-size:14px;">Orthomosaic maps
-                            </figcaption>
-                        </figure>
-                        <p style="text-align:left;"> Drone images are used to recreate a highly accurate orthomosaic map of the mining site
-                            or quarry. Each pixel contains 2D geo-tagged
-                            information (X, Y) and can be used for
-                            distance and surface measuleft/p>
-                        <p><span class="fw-bold">File formats: </span>geoTIFF (.tiff), .jpg, .png, Google
-                            tiles (.kml, .html)</p>
-                    </div>
-                </div>
-                <div class="col-md-6  animated animatedFadeInUp fadeInUp">
-                    <div class="text-muted text-center text-md-start">
-                        <figure>
-                            <img class="img-fluid rounded-3 w-100" src="assets/images/services/s16.jpg">
-                            <figcaption class="text-muted text-center mt-2 fw-bold" style="font-size:14px;">3D point cloud
-                            </figcaption>
-                        </figure>
-                        <p style="text-align:left;"> Drone images are used to recreate a highly accurate orthomosaic map of the mining site
-                            or quarry. Each pixel contains 2D geo-tagged
-                            information (X, Y) and can be used for
-                            distance and surface measurements.</p>
-                        </p>
-                        <p><span class="fw-bold">File formats: </span>.las, .laz, .ply, .xyz</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="mt-5">
-            <div class="col-md-12  animated animatedFadeInUp fadeInUp mt-3">
-                <div class="text-muted text-center text-md-start">
-                    <p style="text-align:left;">The data outputs of ADEGO are post-processing software agnostic, therefore
-                        compatible with any post-processing solutions and existing workflows. </p>
-                </div>
-            </div>
-            <div class="col-md-12 row animated animatedFadeInUp fadeInUp mt-2">
-                <div class="col-md-6  animated animatedFadeInUp fadeInUp">
-                    <div class="text-muted text-center text-md-start">
-                        <figure>
-                            <img class="img-fluid rounded-3 w-100" src="assets/images/services/s17.jpg">
-                            <figcaption class="text-muted text-center my-2 fw-bold" style="font-size:14px;">Digital terrain model (DTM)
-                            </figcaption>
-                        </figure>
-                        <p style="text-align:left;"> Drone images are used to recreate a highly accurate orthomosaic map of the mining site
-                            or quarry. Each pixel contains 2D geo-tagged
-                            information (X, Y) and can be used for
-                            distance and surface measurements. </p>
-                        <p><span class="fw-bold">File formats: </span>geoTIFF (.tiff), .jpg, .png, Google
-                            tiles (.kml, .html)</p>
-                    </div>
-                </div>
-                <div class="col-md-6  animated animatedFadeInUp fadeInUp">
-                    <div class="text-muted text-center text-md-start">
-                        <figure>
-                            <img class="img-fluid rounded-3 w-100" src="assets/images/services/s18.jpg">
-                            <figcaption class="text-muted text-center my-2 fw-bold" style="font-size:14px;">3D textured mesh
-                            </figcaption>
-                        </figure>
-                        <p style="text-align:left;"> Drone images are used to recreate a highly accurate orthomosaic map of the mining site
-                            or quarry. Each pixel contains 2D geo-tagged
-                            information (X, Y) and can be used for
-                            distance and surface measurements.</p>
-                        </p>
-                        <p><span class="fw-bold">File formats: </span>.las, .laz, .ply, .xyz</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="mt-5 animated animatedFadeInUp fadeInUp">
-        <h3 class="fw-bold text-primary py-3">Features</h3>
-        <div class="row align-items-center mt-4">
-            <div class="col-md-12">
-                <div class=""><img class="img-fluid rounded-3 w-100" src="assets/images/services/s19.jpg"></div>
-            </div>
-        </div>
-    </div>
-
-    <div class="mt-5 animated animatedFadeInUp fadeInUp">
-        <h3 class="fw-bold text-primary py-3">UAV and Camera Sensors Details</h3>
-        <div class="row align-items-center mt-4">
-            <div class="col-md-12">
-                <div class=""><img class="img-fluid rounded-3 w-100" src="assets/images/services/s20.jpg"></div>
-            </div>
-        </div>
-    </div>
-
-    <div class="mt-5 animated animatedFadeInUp fadeInUp">
-        <h3 class="fw-bold text-primary py-3">Methodology</h3>
-        <div class="row align-items-center mt-4">
-            <div class="col-md-12">
-                <div class=""><img class="img-fluid rounded-3 w-100" src="assets/images/services/s21.jpg"></div>
-            </div>
-        </div>
-    </div>
-
-    <div class="mt-5 animated animatedFadeInUp fadeInUp">
-        <h5 class="fw-bold text-secondary py-3">Phantom 4 RTK Flight for smaller areas around 100 – 300 hectors </h5>
-        <p>3 double grid missions where executed concentrating the center part of the
-            mine excluding the outer buffer area. This mission was conducted at a height
-            of 70m for good GSD</p>
-    </div>
-
-    <div class="mt-2 animated animatedFadeInUp fadeInUp">
-        <h5 class="fw-bold text-secondary py-3">Talon UAS Flight for big areas </h5>
-        <p>A single flight of Talon with single grid was done over entire height at an
-            altitude of 100m with 24MP camera. Thus covering the outer area and also
-            adding more detail to the center point of the mine.</p>
-    </div>
-
-    <div class="gx-5 mt-5 gallery animated animatedFadeInUp fadeInUp">
-        <div>
-            <h3 class="fw-bold text-primary py-3">Pre Flight Photos</h3>
-            <div class="row">
-                <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
-                    <img
-                        src="assets/images/services/s22.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp"
-                        alt="Boat on Calm Water" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-
-                    <img
-                        src="assets/images/services/s23.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp"
-                        alt="Wintry Mountain Landscape" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-                </div>
-
-                <div class="col-lg-6 mb-4 mb-lg-0">
-                    <img
-                        src="assets/images/services/s24.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp"
-                        alt="Mountains in the Clouds" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-
-                    <img
-                        src="assets/images/services/s25.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp"
-                        alt="Boat on Calm Water" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="row animated animatedFadeInUp fadeInUp mt-5">
-        <h3 class="fw-bold text-primary py-3">Mining Pre Plan</h3>
-
-        <div class="col-md-12 row animated animatedFadeInUp fadeInUp mt-2">
-            <div class="col-md-6  animated animatedFadeInUp fadeInUp">
-                <div class="text-muted text-center text-md-start">
-                    <figure>
-                        <img class="img-fluid rounded-3 w-100" src="assets/images/services/s27.jpg">
-                        <figcaption class="text-muted text-center mt-2 fw-bold" style="font-size:14px;">Area of Interest
-                        </figcaption>
-                    </figure>
-                </div>
-            </div>
-            <div class="col-md-6  animated animatedFadeInUp fadeInUp">
-                <div class="text-muted text-center text-md-start">
-                    <figure>
-                        <img class="img-fluid rounded-3 w-100" src="assets/images/services/s28.jpg">
-                        <figcaption class="text-muted text-center mt-2 fw-bold" style="font-size:14px;">Double Grid Mission
-                            Planned over AOI
-                        </figcaption>
-                    </figure>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="row animated animatedFadeInUp fadeInUp mt-5">
-        <h3 class="fw-bold text-primary py-3">DGPS Survey</h3>
-        <div class="col-md-12 animated animatedFadeInUp fadeInUp mt-3">
-            <div class="text-muted text-center text-md-start">
-                <figure>
-                    <img class="img-fluid rounded-3 w-100" src="assets/images/services/s29.jpg">
-                </figure>
-            </div>
-        </div>
-    </div>
-
-    <div class="gx-5 mt-2 gallery animated animatedFadeInUp fadeInUp">
-        <div>
-            <div class="row">
-                <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
-                    <img
-                        src="assets/images/services/s30.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp"
-                        alt="Boat on Calm Water" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-                </div>
-                <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
-                    <img
-                        src="assets/images/services/s31.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp"
-                        alt="Wintry Mountain Landscape" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="mt-5 animated animatedFadeInUp fadeInUp">
-        <h3 class="fw-bold text-primary py-3">Analyze project data</h3>
-        <div class="row align-items-center mt-4">
-            <div class="col-md-12">
-                <div class=""><img class="img-fluid rounded-3 w-100" src="assets/images/services/s32.jpg"></div>
+        <div class="mt-5 animatedFadeInUp">
+            <div class="modern-card p-2">
+                <img class="img-fluid rounded-4 w-100" src="assets/images/services/s8.jpg" alt="Drone Aerial Surveying Overview">
             </div>
         </div>
     </div>
 </section>
 
+<!-- Benefits of Drones in Mining -->
+<section class="py-5 bg-surface">
+    <div class="container py-3">
+        <div class="row justify-content-center text-center mb-5 animatedFadeInUp">
+            <div class="col-lg-8">
+                <span class="section-eyebrow">UAV Advantages</span>
+                <h2 class="section-heading">Benefits of Using Drones in Mining</h2>
+            </div>
+        </div>
 
-<div class="contact-us mb-5 container  animated animatedFadeInUp fadeInUp">
-    <div class="hero">
-        <span class="text-muted pt-4">Feel free to ask </span>
-        <h2 class="pb-2 text-muted fw-bold">For More Details</h1>
-            <p>Click on <a href="contact.php" class="btn btn-outline-primary btn-sm rounded-pill">Contact us</a></p>
+        <div class="row g-4">
+            <div class="col-md-4 animatedFadeInUp">
+                <div class="modern-card p-4 h-100 d-flex flex-column">
+                    <div class="mb-3">
+                        <span class="display-5 fw-bold text-warning">30x</span>
+                        <span class="d-block small text-uppercase fw-bold text-muted">Faster Data Collection</span>
+                    </div>
+                    <h5 class="fw-bold mb-2">Faster &amp; Repeatable Surveys at Lower Cost</h5>
+                    <p class="text-muted small mb-0">
+                        Capturing data with a drone is up to 30 times faster than traditional land-based methods without exposing surveyors to active sites. Changes between periodic surveys can be tracked automatically, substantially reducing long-term monitoring costs.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 animatedFadeInUp">
+                <div class="modern-card p-4 h-100 d-flex flex-column">
+                    <div class="mb-3">
+                        <span class="display-5 fw-bold text-success">100%</span>
+                        <span class="d-block small text-uppercase fw-bold text-muted">Safe Site Operations</span>
+                    </div>
+                    <h5 class="fw-bold mb-2">Improved Worker &amp; Site-Safety Management</h5>
+                    <p class="text-muted small mb-0">
+                        Drones safely survey steep slopes, active quarries, and stockpiles that are difficult or hazardous to reach with ground equipment—eliminating risks to personnel without interrupting machinery movement or mining operations.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 animatedFadeInUp">
+                <div class="modern-card p-4 h-100 d-flex flex-column">
+                    <div class="mb-3">
+                        <span class="display-5 fw-bold text-primary">1 cm/px</span>
+                        <span class="d-block small text-uppercase fw-bold text-muted">High Point Density</span>
+                    </div>
+                    <h5 class="fw-bold mb-2">Highly Accurate Measurements</h5>
+                    <p class="text-muted small mb-0">
+                        By capturing thousands of dense data points across every stockpile, drone surveys surpass total stations in capturing surface undulations—reducing volumetric deviation and improving financial audits and regulatory compliance.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-5 animatedFadeInUp">
+            <div class="modern-card p-2">
+                <img class="img-fluid rounded-4 w-100" src="assets/images/services/s9.jpg" alt="Mining Drone Survey Benefits">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Applications in Mining -->
+<section class="py-5">
+    <div class="container py-3">
+        <div class="mb-5 animatedFadeInUp">
+            <span class="section-eyebrow">Field Applications</span>
+            <h2 class="section-heading">Applications in Mining</h2>
+        </div>
+
+        <div class="row g-4 align-items-center mb-5 animatedFadeInUp">
+            <div class="col-lg-7">
+                <h4 class="fw-bold text-primary mb-3">Stockpile Inventory &amp; Management</h4>
+                <p class="text-muted mb-0">
+                    Since stockpiles are irregular in shape and often exhibit craters, estimating their volume accurately with ground-based instruments is slow, costly, and hazardous for surveyors working near heavy machinery. Aerial photogrammetry provides rapid, non-intrusive measurements.
+                </p>
+            </div>
+            <div class="col-lg-5">
+                <figure class="modern-card p-2 mb-0">
+                    <img class="img-fluid rounded-3 w-100" src="assets/images/services/s10.jpg" alt="Stockpile Cut Fill Volume Calculation">
+                    <figcaption class="text-muted text-center small p-2">
+                        Cut, fill, net volume, and surface area are calculated immediately once a polygon boundary is drawn over a stockpile or trench.
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <div class="row g-4 align-items-center mb-5 animatedFadeInUp">
+            <div class="col-lg-7">
+                <h4 class="fw-bold text-primary mb-3">More &amp; Better Data with Drone Surveys</h4>
+                <p class="text-muted mb-0">
+                    Drone imagery generates dense point clouds, Digital Surface Models (DSM), Digital Terrain Models (DTM), and full 3D site reconstructions. With thousands of surveyed points, monthly reconciliations, year-end audits, and subcontractor earthwork validation become objective and highly repeatable.
+                </p>
+            </div>
+            <div class="col-lg-5">
+                <figure class="modern-card p-2 mb-0">
+                    <img class="img-fluid rounded-3 w-100" src="assets/images/services/s11.jpg" alt="Multiple Stockpile Volume Measurement">
+                    <figcaption class="text-muted text-center small p-2">
+                        Multiple stockpile volumes can be measured simultaneously and exported directly into audit-ready PDF reports.
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <div class="modern-card p-4 mb-5 animatedFadeInUp bg-surface">
+            <h4 class="fw-bold text-primary mb-2">More Frequent Data for Weekly &amp; Monthly Management</h4>
+            <p class="text-muted mb-0">
+                Because aerial surveys are rapid and economical, weekly, monthly, or quarterly site flights become practical without waiting for semi-annual surveys—improving operational inventory visibility while keeping field personnel out of active pit hazards.
+            </p>
+        </div>
+
+        <!-- Efficient, Accurate and Safe Data Capture -->
+        <div class="row g-4 align-items-center mb-5 animatedFadeInUp">
+            <div class="col-lg-7">
+                <span class="section-eyebrow">Operational Impact</span>
+                <h3 class="fw-bold mb-3">Efficient, Accurate &amp; Safe Data Capture</h3>
+                <p class="text-muted">
+                    Mining operators adopting drone workflows gain rapid, comprehensive visibility across large quarry and mine footprints—improving coordination between onsite teams and management while lowering surveying cost.
+                </p>
+                <p class="text-muted mb-0">
+                    High-resolution 3D surface models generated before and after drilling or blasting enable precise extraction volume calculations, optimized haul-truck allocation, lower explosive costs, and continuous monitoring of slopes, tailings dams, berm heights, and safety benches.
+                </p>
+            </div>
+            <div class="col-lg-5">
+                <figure class="modern-card p-2 mb-0">
+                    <img class="img-fluid rounded-3 w-100" src="assets/images/services/s12.jpg" alt="Volumetric Precision Comparison">
+                    <figcaption class="text-muted text-center small p-2">
+                        Drone data delivers denser volumetric measurements than traditional ground-based GNSS, enabling accurate stockpile valuation.
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <div class="row g-4 animatedFadeInUp">
+            <div class="col-md-6">
+                <figure class="modern-card p-2 mb-0">
+                    <img class="img-fluid rounded-3 w-100" src="assets/images/services/s13.jpg" alt="Pre-Blasting Site Assessment">
+                    <figcaption class="text-dark text-center small fw-semibold p-2">Pre-Drilling &amp; Pre-Blasting Topographic Assessment</figcaption>
+                </figure>
+            </div>
+            <div class="col-md-6">
+                <figure class="modern-card p-2 mb-0">
+                    <img class="img-fluid rounded-3 w-100" src="assets/images/services/s14.jpg" alt="Post-Blasting Volumetric Assessment">
+                    <figcaption class="text-dark text-center small fw-semibold p-2">Post-Blasting Extraction &amp; Slope Assessment</figcaption>
+                </figure>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Data Outputs -->
+<section class="py-5 bg-surface">
+    <div class="container py-3">
+        <div class="mb-5 animatedFadeInUp">
+            <span class="section-eyebrow">Deliverables</span>
+            <h2 class="section-heading mb-2">Data Outputs</h2>
+            <p class="text-muted">All ADEGO spatial outputs are post-processing software agnostic and seamlessly compatible with industry-standard GIS, CAD, and mining software workflows.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 animatedFadeInUp">
+                <div class="modern-card p-3 h-100">
+                    <img class="img-fluid rounded-3 w-100 mb-3" src="assets/images/services/s15.jpg" alt="Orthomosaic Maps">
+                    <h5 class="fw-bold mb-2">Orthomosaic Maps</h5>
+                    <p class="text-muted small mb-2">
+                        Stitched and geometrically corrected drone imagery producing a high-resolution, true-scale 2D map where every pixel is geo-tagged (X, Y) for precise distance, perimeter, and area measurements.
+                    </p>
+                    <p class="small mb-0"><strong>File formats:</strong> <code>geoTIFF (.tiff), .jpg, .png, Google tiles (.kml, .html)</code></p>
+                </div>
+            </div>
+
+            <div class="col-md-6 animatedFadeInUp">
+                <div class="modern-card p-3 h-100">
+                    <img class="img-fluid rounded-3 w-100 mb-3" src="assets/images/services/s16.jpg" alt="3D Point Cloud">
+                    <h5 class="fw-bold mb-2">3D Point Cloud</h5>
+                    <p class="text-muted small mb-2">
+                        Densified millions-of-points 3D spatial datasets (X, Y, Z + RGB) representing terrain, benches, vegetation, and structures for accurate volumetric cut/fill modeling and engineering analysis.
+                    </p>
+                    <p class="small mb-0"><strong>File formats:</strong> <code>.las, .laz, .ply, .xyz</code></p>
+                </div>
+            </div>
+
+            <div class="col-md-6 animatedFadeInUp">
+                <div class="modern-card p-3 h-100">
+                    <img class="img-fluid rounded-3 w-100 mb-3" src="assets/images/services/s17.jpg" alt="Digital Terrain Model (DTM)">
+                    <h5 class="fw-bold mb-2">Digital Terrain Model (DTM)</h5>
+                    <p class="text-muted small mb-2">
+                        Bare-earth elevation models filtered of buildings, machinery, and vegetation—ideal for contour generation, hydrological drainage planning, earthwork grading, and slope stability studies.
+                    </p>
+                    <p class="small mb-0"><strong>File formats:</strong> <code>geoTIFF (.tiff), .jpg, .png, Google tiles (.kml, .html)</code></p>
+                </div>
+            </div>
+
+            <div class="col-md-6 animatedFadeInUp">
+                <div class="modern-card p-3 h-100">
+                    <img class="img-fluid rounded-3 w-100 mb-3" src="assets/images/services/s18.jpg" alt="3D Textured Mesh">
+                    <h5 class="fw-bold mb-2">3D Textured Mesh</h5>
+                    <p class="text-muted small mb-2">
+                        Photorealistic triangulated 3D surface reconstructions textured with high-resolution aerial imagery for visual site inspections, stakeholder walkthroughs, and structural monitoring.
+                    </p>
+                    <p class="small mb-0"><strong>File formats:</strong> <code>.las, .laz, .ply, .xyz</code></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features, UAV Sensors & Methodology -->
+<section class="py-5">
+    <div class="container py-3">
+        <div class="mb-5 animatedFadeInUp">
+            <span class="section-eyebrow">Technical Capabilities</span>
+            <h2 class="section-heading mb-4">Features</h2>
+            <div class="modern-card p-2">
+                <img class="img-fluid rounded-4 w-100" src="assets/images/services/s19.jpg" alt="Survey Features">
+            </div>
+        </div>
+
+        <div class="mb-5 animatedFadeInUp">
+            <h3 class="fw-bold mb-4">UAV and Camera Sensor Details</h3>
+            <div class="modern-card p-2">
+                <img class="img-fluid rounded-4 w-100" src="assets/images/services/s20.jpg" alt="UAV and Camera Sensors Details">
+            </div>
+        </div>
+
+        <div class="mb-5 animatedFadeInUp">
+            <h3 class="fw-bold mb-4">Survey Methodology</h3>
+            <div class="modern-card p-2 mb-4">
+                <img class="img-fluid rounded-4 w-100" src="assets/images/services/s21.jpg" alt="Survey Methodology">
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="modern-card p-4 h-100">
+                        <h5 class="fw-bold text-primary mb-2">Phantom 4 RTK Flight (100 – 300 Hectares)</h5>
+                        <p class="text-muted small mb-0">
+                            Three double-grid missions were executed concentrating on the central mine area excluding the outer buffer zone, conducted at 70m altitude to achieve optimal Ground Sampling Distance (GSD).
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="modern-card p-4 h-100">
+                        <h5 class="fw-bold text-primary mb-2">Talon UAS Flight (Large Areas)</h5>
+                        <p class="text-muted small mb-0">
+                            A single-grid Talon fixed-wing UAS flight was executed at 100m altitude with a 24MP camera, covering both the outer perimeter and capturing detailed core mine topography.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pre-Flight Photos -->
+        <div class="mb-5 gallery animatedFadeInUp">
+            <h3 class="fw-bold mb-4">Pre-Flight Operations</h3>
+            <div class="row g-4">
+                <?php foreach (['s22.jpg', 's23.jpg', 's24.jpg', 's25.jpg'] as $idx => $img): ?>
+                    <div class="col-md-6">
+                        <div class="gallery-card">
+                            <img src="assets/images/services/<?= $img ?>" alt="Pre-Flight Survey Preparation <?= $idx + 1 ?>" data-bs-toggle="modal" data-bs-target="#imageModal">
+                        </div>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+        </div>
+
+        <!-- Mining Pre-Plan -->
+        <div class="mb-5 animatedFadeInUp">
+            <h3 class="fw-bold mb-4">Mining Pre-Plan</h3>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <figure class="modern-card p-2 mb-0">
+                        <img class="img-fluid rounded-3 w-100" src="assets/images/services/s27.jpg" alt="Area of Interest">
+                        <figcaption class="text-dark text-center small fw-semibold p-2">Area of Interest (AOI)</figcaption>
+                    </figure>
+                </div>
+                <div class="col-md-6">
+                    <figure class="modern-card p-2 mb-0">
+                        <img class="img-fluid rounded-3 w-100" src="assets/images/services/s28.jpg" alt="Double Grid Mission Planned over AOI">
+                        <figcaption class="text-dark text-center small fw-semibold p-2">Double Grid Mission Planned over AOI</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+
+        <!-- DGPS Survey -->
+        <div class="mb-5 animatedFadeInUp">
+            <h3 class="fw-bold mb-4">DGPS Survey</h3>
+            <div class="modern-card p-2 mb-4">
+                <img class="img-fluid rounded-4 w-100" src="assets/images/services/s29.jpg" alt="DGPS Ground Control Survey">
+            </div>
+            <div class="row g-4 gallery">
+                <div class="col-md-6">
+                    <div class="gallery-card">
+                        <img src="assets/images/services/s30.jpg" alt="DGPS Field Survey Station 1" data-bs-toggle="modal" data-bs-target="#imageModal">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="gallery-card">
+                        <img src="assets/images/services/s31.jpg" alt="DGPS Field Survey Station 2" data-bs-toggle="modal" data-bs-target="#imageModal">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Analyze Project Data -->
+        <div class="animatedFadeInUp">
+            <h3 class="fw-bold mb-4">Analyze Project Data</h3>
+            <div class="modern-card p-2">
+                <img class="img-fluid rounded-4 w-100" src="assets/images/services/s32.jpg" alt="Geospatial Project Data Analysis">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Strip -->
+<section class="pb-5">
+    <div class="container animatedFadeInUp">
+        <div class="cta-strip p-4 p-md-5 text-center">
+            <span class="section-eyebrow">Need Survey Support?</span>
+            <h3 class="fw-bold mb-2">Request a Survey Proposal or Site Consultation</h3>
+            <p class="text-muted mb-4">Talk to our surveying and UAV engineering specialists about your project scope and timeline.</p>
+            <a href="contact.php" class="btn btn-primary btn-lg rounded-pill px-5 fw-semibold">Contact Us <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+    </div>
+</section>
+
+<!-- Lightbox Modal -->
+<div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0 shadow-lg overflow-hidden">
+            <div class="modal-header bg-navy text-white border-0">
+                <h6 class="modal-title text-white fw-semibold" id="imageModalLabel">Survey Preview</h6>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center bg-light p-3">
+                <img id="modalImage" src="" class="img-fluid rounded" alt="Full Size Image" style="max-height: 78vh; object-fit: contain;">
+            </div>
+        </div>
     </div>
 </div>
 
-
-<?php require_once 'inc/footer.php' ?>
+<?php require_once 'inc/footer.php'; ?>

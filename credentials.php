@@ -1,152 +1,87 @@
-<?php require_once 'inc/header.php' ?>
+<?php
+$page_title = 'Credentials | Adego Communication Pvt Ltd';
+$page_description = 'Explore Adego Communication Pvt Ltd work orders, industry seminar participations, and geospatial project credentials.';
+require_once 'inc/header.php';
+?>
 
-<section class="container py-5 mt-5">
+<!-- Page Banner -->
+<section class="page-banner text-center">
+    <div class="container">
+        <div class="breadcrumb-banner">
+            <a href="index.php">Home</a> <span>/</span> <span>Resources</span> <span>/</span> <span>Credentials</span>
+        </div>
+        <div>
+            <span class="page-banner-eyebrow">Resources We Have</span>
+        </div>
+        <h1 class="mb-3">Credentials</h1>
+        <p class="lead">Showcasing our expertise, work orders, and achievements in delivering quality and reliability.</p>
+    </div>
+</section>
 
-    <div class="container mt-5 rounded px-4 shadow mb-5 py-4">
-        <div class="row justify-content-center">
-            <div class="col-md-8  animated animatedFadeInUp fadeInUp">
-                <div class="text-center">
-                    <span class="text-muted">Resources we have</span>
-                    <h1 class="display-5 fw-bold">Credentials</h1>
-                    <p class="text-muted">Showcasing our expertise and achievements in delivering quality and reliability.</p>
+<!-- Overview -->
+<section class="py-5">
+    <div class="container py-3">
+        <div class="row g-5 align-items-center mb-5 animatedFadeInUp">
+            <div class="col-lg-7">
+                <span class="section-eyebrow">Verified Track Record</span>
+                <h2 class="section-heading mb-3">Our Portfolio &amp; Recognitions</h2>
+                <p class="text-secondary fs-5 mb-0">
+                    ADEGO Communication Pvt Ltd is dedicated to excellence, backed by our portfolio of work orders and participation in industry seminars and workshops. Our credentials reflect our commitment to delivering quality solutions and staying at the forefront of Geographic Information Systems (GIS), Remote Sensing (RS), and Engineering Surveying. Browse through our work orders and certificates below to explore our active role in industry advancements.
+                </p>
+            </div>
+            <div class="col-lg-5">
+                <div class="modern-card p-2">
+                    <img class="img-fluid rounded-4 w-100" src="assets/images/resources/credential.png" alt="ADEGO Credentials">
                 </div>
             </div>
         </div>
-    </div>
-    <div class="row mt-5">
-        <div>
-            <div class="row align-items-center  animated animatedFadeInUp fadeInUp">
-                <div class="col-md-8">
-                    <h3 class="fw-bold text-primary py-3">Credentials</h3>
-                    <div class="text-muted text-center text-md-start">
-                        <p style="text-align:left;">ADEGO Communication Pvt Ltd is dedicated to excellence, backed by our portfolio of work orders and participation in industry seminars and workshops. Our credentials reflect our commitment to delivering quality solutions and staying at the forefront of Geographic Information Systems (GIS), Remote Sensing (RS), and Engineering Surveying. Browse through our work orders and certificates to understand our active role in industry advancements and our commitment to continued professional development.</p>
+
+        <!-- Credentials Grid -->
+        <div class="row g-4 gallery">
+            <?php for ($i = 1; $i <= 12; $i++): ?>
+                <div class="col-sm-6 col-lg-4 animatedFadeInUp">
+                    <div class="gallery-card">
+                        <img src="assets/images/resources/r<?= $i ?>.jpg"
+                            alt="ADEGO Credential Document <?= $i ?>"
+                            data-bs-toggle="modal"
+                            data-bs-target="#imageModal"
+                            loading="lazy">
                     </div>
                 </div>
-                <div class="col-md-4">
-                    <div class=""><img class="img-fluid rounded-3 w-100" src="assets/images/resources/credential.png"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="row mt-5 gallery">
-        <div>
-            <div class="row">
-                <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
-                    <img
-                        src="assets/images/resources/r1.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp img-thumbnail shadow-sm"
-                        alt="Boat on Calm Water" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-
-                    <img
-                        src="assets/images/resources/r2.jpg"
-                        class=" w-100 shadow-1-strong rounded mb-4 animated animatedFadeInUp fadeInUp img-thumbnail shadow-sm"
-                        alt="Wintry Mountain Landscape" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-                </div>
-
-                <div class="col-lg-6 mb-4 mb-lg-0">
-                    <img
-                        src="assets/images/resources/r3.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp shadow-sm"
-                        alt="Mountains in the Clouds" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-
-                    <img
-                        src="assets/images/resources/r4.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp shadow-sm"
-                        alt="Boat on Calm Water" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-                </div>
-
-                <div class="col-lg-6 mb-4 mb-lg-0">
-                    <img
-                        src="assets/images/resources/r5.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp shadow-sm"
-                        alt="Waves at Sea" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-
-                    <img
-                        src="assets/images/resources/r6.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp shadow-sm"
-                        alt="Yosemite National Park" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-                </div>
-                <div class="col-lg-6 mb-4 mb-lg-0">
-                    <img
-                        src="assets/images/resources/r7.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp shadow-sm"
-                        alt="Waves at Sea" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-
-                    <img
-                        src="assets/images/resources/r8.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp shadow-sm"
-                        alt="Yosemite National Park" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-                </div>
-                <div class="col-lg-6 mb-4 mb-lg-0">
-                    <img
-                        src="assets/images/resources/r9.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp shadow-sm"
-                        alt="Waves at Sea" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-
-                    <img
-                        src="assets/images/resources/r10.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp shadow-sm"
-                        alt="Yosemite National Park" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-                </div>
-                <div class="col-lg-6 mb-4 mb-lg-0">
-                    <img
-                        src="assets/images/resources/r11.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp shadow-sm"
-                        alt="Waves at Sea" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-
-                    <img
-                        src="assets/images/resources/r12.jpg"
-                        class="w-100 shadow-1-strong rounded mb-4  animated animatedFadeInUp fadeInUp shadow-sm"
-                        alt="Waves at Sea" data-bs-toggle="modal"
-                        data-bs-target="#imageModal" />
-                </div>
-            </div>
+            <?php endfor; ?>
         </div>
     </div>
 </section>
 
+<!-- Explore Gallery & CTA -->
+<section class="pb-5">
+    <div class="container animatedFadeInUp">
+        <div class="text-center mb-4">
+            <p class="text-muted mb-2">Want to see our field operations and project highlights?</p>
+            <a href="gallery.php" class="btn btn-outline-primary rounded-pill px-4 fw-semibold">View Project Gallery <i class="fas fa-images ms-2"></i></a>
+        </div>
+        <div class="cta-strip p-4 p-md-5 text-center">
+            <span class="section-eyebrow">Feel Free to Ask</span>
+            <h3 class="fw-bold mb-2">Need Official Credentials for Tender or Vendor Evaluation?</h3>
+            <p class="text-muted mb-4">Reach out to our team for verified project documentation and capability statements.</p>
+            <a href="contact.php" class="btn btn-primary btn-lg rounded-pill px-5 fw-semibold">Contact Us <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+    </div>
+</section>
 
-<!-- bootstrap modal -->
-
+<!-- Bootstrap Lightbox Modal -->
 <div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-        <div class="modal-content">
-            <div class="modal-header bg-primary bg-gradient">
-                <!-- <h5 class="modal-title" id="imageModalLabel">Preview</h5> -->
-                <button type="button" class="btn-close btn-light" data-bs-dismiss="modal" aria-label="Close"></button>
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0 shadow-lg overflow-hidden">
+            <div class="modal-header bg-navy text-white border-0">
+                <h6 class="modal-title text-white fw-semibold" id="imageModalLabel">Credential Preview</h6>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
-            <div class="modal-body">
-                <img id="modalImage" src="" class="img-fluid" alt="Full Size Image">
+            <div class="modal-body text-center bg-light p-3">
+                <img id="modalImage" src="" class="img-fluid rounded" alt="Full Size Image" style="max-height: 78vh; object-fit: contain;">
             </div>
         </div>
     </div>
 </div>
 
-<div class=" container  animated animatedFadeInUp fadeInUp">
-    <div class="">
-        <p class="text-secondary text-center">Do you want to explore more? Click on <a href="gallery.php" class="btn btn-outline-secondary btn-sm rounded-pill">View Gallery</a></p>
-    </div>
-</div>
-
-<div class="contact-us mb-5 container  animated animatedFadeInUp fadeInUp">
-    <div class="hero">
-        <span class="text-muted pt-4">Feel free to ask </span>
-        <h2 class="pb-2 text-muted fw-bold">For More Details</h1>
-            <p>Click on <a href="contact.php" class="btn btn-outline-primary btn-sm rounded-pill">Contact us</a></p>
-    </div>
-</div>
-
-
-<?php require_once 'inc/footer.php' ?>
+<?php require_once 'inc/footer.php'; ?>

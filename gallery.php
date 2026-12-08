@@ -1,76 +1,108 @@
-<?php require_once 'inc/header.php' ?>
+<?php
+$page_title = 'Gallery | Adego Communication Pvt Ltd';
+$page_description = 'Explore photos from ADEGO Communication Pvt Ltd field surveys, mining drone projects, team dedication, and certifications.';
+require_once 'inc/header.php';
 
-<section class="container py-5 mt-5">
+$galleryPath = 'assets/images/gallery';
+$categories = [];
 
-    <div class="container mt-5">
-        <div class="row justify-content-center  animated animatedFadeInUp fadeInUp rounded px-4 shadow mb-5 py-4">
-            <div class="col-md-8">
-                <div class="text-center">
-                    <span class="text-muted">Discover the Highlights</span>
-                    <h1 class="display-5 fw-bold">Gallery</h1>
-                    <p class="lead">A Showcase of Our GIS, Mapping, and Surveying Expertise.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="row mt-5 gallery">
-        <div>
-            <div class="row">
-                <?php
-                function loadGallery($galleryPath)
-                {
-                    if (is_dir($galleryPath)) {
-
-                        $folders = scandir($galleryPath);
-
-                        foreach ($folders as $folder) {
-
-                            if ($folder !== '.' && $folder !== '..' && is_dir($galleryPath . '/' . $folder)) {
-
-                                echo "<h3 class='my-4 px-3 py-2 animated animatedFadeInUp fadeInUp text-light bg-info bg-gradient rounded'>" . ucfirst($folder) . "</h3>";
-
-                                $images = scandir($galleryPath . '/' . $folder);
-
-                                foreach ($images as $image) {
-                                    $imagePath = $galleryPath . '/' . $folder . '/' . $image;
-                                    if (in_array(strtolower(pathinfo($imagePath, PATHINFO_EXTENSION)), ['jpg', 'jpeg', 'png', 'gif'])) {
-                                        echo "
-                                        <div class='col-lg-4 mb-0 mb-lg-0 mb-5'>
-                                            <img src='$imagePath' class='w-100 h-100 img-thumbnail shadow-1-strong rounded animated animatedFadeInUp fadeInUp' alt='$image' data-bs-toggle='modal' data-bs-target='#imageModal' />
-                                        </div>
-                                        ";
-                                    }
-                                }
-                            }
-                        }
-                    } else {
-                        echo "Gallery folder does not exist.";
-                    }
+if (is_dir($galleryPath)) {
+    $folders = scandir($galleryPath);
+    foreach ($folders as $folder) {
+        if ($folder !== '.' && $folder !== '..' && is_dir($galleryPath . '/' . $folder)) {
+            $images = [];
+            $files = scandir($galleryPath . '/' . $folder);
+            foreach ($files as $file) {
+                $fullPath = $galleryPath . '/' . $folder . '/' . $file;
+                $ext = strtolower(pathinfo($fullPath, PATHINFO_EXTENSION));
+                if (is_file($fullPath) && in_array($ext, ['jpg', 'jpeg', 'png', 'gif', 'webp'])) {
+                    $images[] = $fullPath;
                 }
+            }
+            if (!empty($images)) {
+                $categories[] = [
+                    'slug' => preg_replace('/[^a-z0-9]+/', '-', strtolower($folder)),
+                    'name' => ucfirst($folder),
+                    'images' => $images,
+                ];
+            }
+        }
+    }
+}
+?>
 
-                $galleryPath = 'assets/images/gallery';
-                loadGallery($galleryPath);
-                ?>
-            </div>
-            <!-- Gallery -->
+<!-- Page Banner -->
+<section class="page-banner text-center">
+    <div class="container">
+        <div class="breadcrumb-banner">
+            <a href="index.php">Home</a> <span>/</span> <span>Gallery</span>
         </div>
+        <div>
+            <span class="page-banner-eyebrow">Discover the Highlights</span>
+        </div>
+        <h1 class="mb-3">Project &amp; Field Gallery</h1>
+        <p class="lead">A showcase of our GIS, drone mapping, mining surveys, certifications, and fieldwork dedication.</p>
     </div>
 </section>
 
-<!-- bootstrap modal -->
-
-<div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-        <div class="modal-content">
-            <div class="modal-header bg-primary bg-gradient">
-                <!-- <h5 class="modal-title" id="imageModalLabel">Preview</h5> -->
-                <button type="button" class="btn-close btn-light" data-bs-dismiss="modal" aria-label="Close"></button>
+<!-- Gallery Section -->
+<section class="py-5">
+    <div class="container py-3">
+        <?php if (!empty($categories)): ?>
+            <!-- Filter Pills -->
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+                <button type="button" class="gallery-filter-btn active" data-filter="all">All Categories</button>
+                <?php foreach ($categories as $cat): ?>
+                    <button type="button" class="gallery-filter-btn" data-filter="<?= htmlspecialchars($cat['slug']) ?>">
+                        <?= htmlspecialchars($cat['name']) ?>
+                    </button>
+                <?php endforeach; ?>
             </div>
-            <div class="modal-body">
-                <img id="modalImage" src="" class="img-fluid" alt="Full Size Image">
+
+            <div class="gallery">
+                <?php foreach ($categories as $cat): ?>
+                    <div class="gallery-category-section mb-5" data-category="<?= htmlspecialchars($cat['slug']) ?>">
+                        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 pb-3 mb-4 border-bottom">
+                            <h3 class="fw-bold mb-0"><?= htmlspecialchars($cat['name']) ?></h3>
+                            <span class="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-2">
+                                <?= count($cat['images']) ?> Photos
+                            </span>
+                        </div>
+                        <div class="row g-4">
+                            <?php foreach ($cat['images'] as $index => $imagePath): ?>
+                                <div class="col-sm-6 col-lg-4">
+                                    <div class="gallery-card">
+                                        <img src="<?= htmlspecialchars($imagePath) ?>"
+                                            alt="<?= htmlspecialchars($cat['name'] . ' - Photo ' . ($index + 1)) ?>"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#imageModal"
+                                            loading="lazy">
+                                    </div>
+                                </div>
+                            <?php endforeach; ?>
+                        </div>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+        <?php else: ?>
+            <div class="alert alert-info text-center">No gallery images found.</div>
+        <?php endif; ?>
+    </div>
+</section>
+
+<!-- Lightbox Modal -->
+<div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0 shadow-lg overflow-hidden">
+            <div class="modal-header bg-navy text-white border-0">
+                <h6 class="modal-title text-white fw-semibold" id="imageModalLabel">Gallery Preview</h6>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center bg-light p-3">
+                <img id="modalImage" src="" class="img-fluid rounded" alt="Full Size Image" style="max-height: 78vh; object-fit: contain;">
             </div>
         </div>
     </div>
 </div>
 
-<?php require_once 'inc/footer.php' ?>
+<?php require_once 'inc/footer.php'; ?>

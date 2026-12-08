@@ -1,51 +1,82 @@
-<footer class="bg-light">
-    <div class="container">
-        <a href="index.php" class="mx-4 d-block pt-4"><img alt="Free Frontend Logo" class="img-fluid" height="" src="assets/images/logo/logo.png" width="140"></a>
-        <div class="row justify-content-between pt-4">
-            <div class="col-12 col-lg-7">
-                <p class="px-3 mb-3 text-muted" style="text-align:justify;">"Welcome to Adego Communication Pvt Ltd – we're glad you're here! Explore our commitment to quality, innovation, and exceptional service. <br>Thank you for visiting our website."</p>
-            </div>
-            <div class="col-12 col-lg-2 small mb-4 md-lg-0 pt-1">
-                <p class="mb-1 px-3"><a class="text-primary text-decoration-none" href="index.php">Home</a></p>
-                <p class="mb-1 px-3"><a class="text-primary text-decoration-none" href="gallery.php">Gallery</a></p>
-                <p class="mb-1 px-3"><a class="text-primary text-decoration-none" href="about.php">About</a></p>
-                <p class="mb-1 px-3"><a class="text-primary text-decoration-none" href="contact.php">Contacts</a></p>
-                <p class="mb-0 px-3"><a class="text-primary text-decoration-none" href="career.php">Career</a></p>
-            </div>
-            <div class="col-12 col-lg-3 pt-1 small text-lg-end mb-3">
-                <p class="mb-1 px-3 fw-bold">Registered Office</p>
-                <p class="m-0 px-3 text-muted">Block-A5-3F Sail City</p>
-                <p class="m-0 px-3 text-muted">New Pundag, Ranchi</p>
-                <p class="m-0 px-3 text-muted">Jharkhand, 834004</p>
-                <p class="px-3 text-muted"><i class="far fa-envelope mr-2"></i> <a class="text-info text-decoration-none" href="mailto:info@adego.in">info@adego.in</a></p>
-            </div>
-        </div>
-        <div class="border-top d-lg-none"></div>
-        <div class="container-fluid">
-            <div class="footer-contacts">
-                <div class="social-links py-3">
-                    <a href="https://www.facebook.com/adegocommunications/"><i class="fab fa-facebook-f"></i></a>
-                    <a href="https://www.instagram.com/adegocommunications/"><i class="fab fa-instagram"></i></a>
-                    <a href="https://www.youtube.com/@Adegocommunication"><i class="fab fa-youtube"></i></a>
-                    <a href="#!"><i class="fab fa-linkedin-in"></i></a>
+<footer class="site-footer text-light pt-5">
+    <div class="container pb-4">
+        <div class="row g-4 justify-content-between">
+            <div class="col-12 col-lg-4">
+                <a href="index.php" class="d-inline-block mb-3 bg-white rounded-3 px-3 py-2 shadow-sm">
+                    <img alt="Adego Communication Pvt Ltd" class="img-fluid" src="assets/images/logo/logo.png" style="height: 42px; width: auto;">
+                </a>
+                <p class="footer-desc mb-3">
+                    Welcome to Adego Communication Pvt Ltd — delivering precision Geographic Information Systems (GIS), Remote Sensing, Drone Surveying, and Environmental Consultancy solutions across India.
+                </p>
+                <div class="footer-social d-flex gap-2">
+                    <a href="https://www.facebook.com/adegocommunications/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/adegocommunications/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/@Adegocommunication" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#!" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                 </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2">
+                <h6 class="footer-heading">Quick Links</h6>
+                <ul class="footer-links list-unstyled">
+                    <li><a href="index.php">Home</a></li>
+                    <li><a href="about.php">About Us</a></li>
+                    <li><a href="credentials.php">Credentials</a></li>
+                    <li><a href="gallery.php">Gallery</a></li>
+                    <li><a href="career.php">Career</a></li>
+                    <li><a href="contact.php">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <h6 class="footer-heading">Services</h6>
+                <ul class="footer-links list-unstyled">
+                    <li><a href="survey.php">Surveying &amp; Drone Mapping</a></li>
+                    <li><a href="gis_mapping.php">GIS Mapping</a></li>
+                    <li><a href="disaster_environment.php">Disaster &amp; Environment</a></li>
+                    <li><a href="training_capacity.php">Training &amp; Capacity Building</a></li>
+                    <li><a href="training.php">Training Programs</a></li>
+                </ul>
+            </div>
+
+            <div class="col-12 col-md-4 col-lg-3">
+                <h6 class="footer-heading">Registered Office</h6>
+                <ul class="footer-contact list-unstyled mb-0">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Block-A5-3F Sail City, New Pundag, Ranchi, Jharkhand - 834004</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@adego.in">info@adego.in</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+917004551533">+91-7004551533</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+918787526521">+91-8787526521</a>
+                    </li>
+                </ul>
             </div>
         </div>
     </div>
 
-    <div class="container-fluid bg-primary bg-gradient">
-        <div class="container d-lg-flex justify-content-center">
-            <div class="py-2">
-                <p class="text-light small fw-light m-0">© 2024 ADEGO. All rights reserved. Developed by <a href="http://sysrootsolution.com" class="text-white fw-bold text-decoration-none ">Sysroot Solution Pvt Ltd.</a></p>
-            </div>
+    <div class="footer-bottom py-3">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-md-start">
+            <p class="small mb-0 text-white-50">
+                &copy; <span id="copyright-data">2026 Adego</span>. All rights reserved.
+            </p>
+            <p class="small mb-0 text-white-50">
+                Developed by <a href="http://sysrootsolution.com" target="_blank" rel="noopener noreferrer" class="text-white fw-semibold text-decoration-none">Sysroot Solution Pvt Ltd.</a>
+            </p>
         </div>
     </div>
 </footer>
 
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-
 <script src="env/constant.js"></script>
 <script src="assets/js/script.js"></script>
 </body>

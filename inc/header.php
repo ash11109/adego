@@ -19,7 +19,7 @@ $meta_description = isset($page_description) ? $page_description : 'Discover Ade
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
     <link rel="stylesheet" href="assets/css/style.css">
@@ -44,10 +44,10 @@ $meta_description = isset($page_description) ? $page_description : 'Discover Ade
                             Services
                         </a>
                         <ul class="dropdown-menu dropdown-menu-modern" aria-labelledby="navbarDropdown">
-                            <li><a class="dropdown-item <?= $current_page === 'survey.php' ? 'active' : '' ?>" href="survey.php"><i class="fas fa-drafting-compass me-2 text-primary-accent"></i>Surveying</a></li>
-                            <li><a class="dropdown-item <?= $current_page === 'disaster_environment.php' ? 'active' : '' ?>" href="disaster_environment.php"><i class="fas fa-leaf me-2 text-primary-accent"></i>Disaster Mgmt. &amp; Environmental Assessment</a></li>
-                            <li><a class="dropdown-item <?= $current_page === 'gis_mapping.php' ? 'active' : '' ?>" href="gis_mapping.php"><i class="fas fa-map-marked-alt me-2 text-primary-accent"></i>GIS Mapping</a></li>
-                            <li><a class="dropdown-item <?= $current_page === 'training_capacity.php' ? 'active' : '' ?>" href="training_capacity.php"><i class="fas fa-chalkboard-teacher me-2 text-primary-accent"></i>Training &amp; Capacity Building</a></li>
+                            <li><a class="dropdown-item <?= $current_page === 'survey.php' ? 'active' : '' ?>" href="survey.php"><i class="fas fa-drafting-compass me-2 text-accent"></i>Surveying &amp; UAV</a></li>
+                            <li><a class="dropdown-item <?= $current_page === 'disaster_environment.php' ? 'active' : '' ?>" href="disaster_environment.php"><i class="fas fa-leaf me-2 text-accent"></i>Disaster Mgmt. &amp; Environmental</a></li>
+                            <li><a class="dropdown-item <?= $current_page === 'gis_mapping.php' ? 'active' : '' ?>" href="gis_mapping.php"><i class="fas fa-map-marked-alt me-2 text-accent"></i>GIS Mapping</a></li>
+                            <li><a class="dropdown-item <?= $current_page === 'training_capacity.php' ? 'active' : '' ?>" href="training_capacity.php"><i class="fas fa-chalkboard-teacher me-2 text-accent"></i>Training &amp; Capacity Building</a></li>
                         </ul>
                     </li>
                     <li class="nav-item dropdown">
@@ -55,8 +55,8 @@ $meta_description = isset($page_description) ? $page_description : 'Discover Ade
                             Resources
                         </a>
                         <ul class="dropdown-menu dropdown-menu-modern" aria-labelledby="navbarDropdown2">
-                            <li><a class="dropdown-item <?= $current_page === 'training.php' ? 'active' : '' ?>" href="training.php"><i class="fas fa-graduation-cap me-2 text-primary-accent"></i>Training</a></li>
-                            <li><a class="dropdown-item <?= $current_page === 'credentials.php' ? 'active' : '' ?>" href="credentials.php"><i class="fas fa-award me-2 text-primary-accent"></i>Credentials</a></li>
+                            <li><a class="dropdown-item <?= $current_page === 'training.php' ? 'active' : '' ?>" href="training.php"><i class="fas fa-graduation-cap me-2 text-accent"></i>Training</a></li>
+                            <li><a class="dropdown-item <?= $current_page === 'credentials.php' ? 'active' : '' ?>" href="credentials.php"><i class="fas fa-award me-2 text-accent"></i>Credentials</a></li>
                         </ul>
                     </li>
                     <li class="nav-item">
@@ -69,7 +69,9 @@ $meta_description = isset($page_description) ? $page_description : 'Discover Ade
                         <a class="nav-link <?= $current_page === 'career.php' ? 'active' : '' ?>" href="career.php">Career</a>
                     </li>
                     <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
-                        <a class="btn btn-nav-cta <?= $current_page === 'contact.php' ? 'active' : '' ?>" href="contact.php">Contact Us</a>
+                        <a class="btn btn-nav-cta <?= $current_page === 'contact.php' ? 'active' : '' ?>" href="contact.php">
+                            Contact Us <i class="fas fa-arrow-right ms-1"></i>
+                        </a>
                     </li>
                 </ul>
             </div>

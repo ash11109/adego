@@ -1,12 +1,12 @@
-<footer class="site-footer text-light pt-5">
-    <div class="container pb-4">
+<footer class="site-footer">
+    <div class="container py-5">
         <div class="row g-4 justify-content-between">
             <div class="col-12 col-lg-4">
                 <a href="index.php" class="d-inline-block mb-3 bg-white rounded-3 px-3 py-2 shadow-sm">
-                    <img alt="Adego Communication Pvt Ltd" class="img-fluid" src="assets/images/logo/logo.png" style="height: 42px; width: auto;">
+                    <img alt="Adego Communication Pvt Ltd" class="img-fluid" src="assets/images/logo/logo.png" style="height: 38px; width: auto;">
                 </a>
                 <p class="footer-desc mb-3">
-                    Welcome to Adego Communication Pvt Ltd — delivering precision Geographic Information Systems (GIS), Remote Sensing, Drone Surveying, and Environmental Consultancy solutions across India.
+                    Adego Communication Pvt Ltd delivers next-generation Geographic Information Systems (GIS), Remote Sensing, Drone Surveying, and Environmental Consultancy across India.
                 </p>
                 <div class="footer-social d-flex gap-2">
                     <a href="https://www.facebook.com/adegocommunications/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
@@ -17,8 +17,8 @@
             </div>
 
             <div class="col-6 col-md-4 col-lg-2">
-                <h6 class="footer-heading">Quick Links</h6>
-                <ul class="footer-links list-unstyled">
+                <h6 class="footer-heading">Navigation</h6>
+                <ul class="footer-links list-unstyled mb-0">
                     <li><a href="index.php">Home</a></li>
                     <li><a href="about.php">About Us</a></li>
                     <li><a href="credentials.php">Credentials</a></li>
@@ -29,8 +29,8 @@
             </div>
 
             <div class="col-6 col-md-4 col-lg-3">
-                <h6 class="footer-heading">Services</h6>
-                <ul class="footer-links list-unstyled">
+                <h6 class="footer-heading">Capabilities</h6>
+                <ul class="footer-links list-unstyled mb-0">
                     <li><a href="survey.php">Surveying &amp; Drone Mapping</a></li>
                     <li><a href="gis_mapping.php">GIS Mapping</a></li>
                     <li><a href="disaster_environment.php">Disaster &amp; Environment</a></li>
@@ -65,11 +65,11 @@
 
     <div class="footer-bottom py-3">
         <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-md-start">
-            <p class="small mb-0 text-white-50">
+            <p class="small mb-0 footer-copy">
                 &copy; <span id="copyright-data">2026 Adego</span>. All rights reserved.
             </p>
-            <p class="small mb-0 text-white-50">
-                Developed by <a href="http://sysrootsolution.com" target="_blank" rel="noopener noreferrer" class="text-white fw-semibold text-decoration-none">Sysroot Solution Pvt Ltd.</a>
+            <p class="small mb-0 footer-copy">
+                Developed by <a href="http://sysrootsolution.com" target="_blank" rel="noopener noreferrer" class="footer-dev-link">Sysroot Solution Pvt Ltd.</a>
             </p>
         </div>
     </div>

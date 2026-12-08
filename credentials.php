@@ -11,7 +11,7 @@ require_once 'inc/header.php';
             <a href="index.php">Home</a> <span>/</span> <span>Resources</span> <span>/</span> <span>Credentials</span>
         </div>
         <div>
-            <span class="page-banner-eyebrow">Resources We Have</span>
+            <span class="page-banner-eyebrow"><span class="live-dot"></span> Resources We Have</span>
         </div>
         <h1 class="mb-3">Credentials</h1>
         <p class="lead">Showcasing our expertise, work orders, and achievements in delivering quality and reliability.</p>
@@ -19,8 +19,8 @@ require_once 'inc/header.php';
 </section>
 
 <!-- Overview -->
-<section class="py-5">
-    <div class="container py-3">
+<section class="section-pad section-white">
+    <div class="container">
         <div class="row g-5 align-items-center mb-5 animatedFadeInUp">
             <div class="col-lg-7">
                 <span class="section-eyebrow">Verified Track Record</span>
@@ -30,8 +30,8 @@ require_once 'inc/header.php';
                 </p>
             </div>
             <div class="col-lg-5">
-                <div class="modern-card p-2">
-                    <img class="img-fluid rounded-4 w-100" src="assets/images/resources/credential.png" alt="ADEGO Credentials">
+                <div class="media-frame">
+                    <img class="img-fluid w-100" src="assets/images/resources/credential.png" alt="ADEGO Credentials">
                 </div>
             </div>
         </div>
@@ -54,17 +54,17 @@ require_once 'inc/header.php';
 </section>
 
 <!-- Explore Gallery & CTA -->
-<section class="pb-5">
+<section class="section-pad-sm section-soft border-top">
     <div class="container animatedFadeInUp">
         <div class="text-center mb-4">
             <p class="text-muted mb-2">Want to see our field operations and project highlights?</p>
-            <a href="gallery.php" class="btn btn-outline-primary rounded-pill px-4 fw-semibold">View Project Gallery <i class="fas fa-images ms-2"></i></a>
+            <a href="gallery.php" class="btn btn-future-outline">View Project Gallery <i class="fas fa-images"></i></a>
         </div>
         <div class="cta-strip p-4 p-md-5 text-center">
-            <span class="section-eyebrow">Feel Free to Ask</span>
+            <span class="hero-eyebrow mb-3">Feel Free to Ask</span>
             <h3 class="fw-bold mb-2">Need Official Credentials for Tender or Vendor Evaluation?</h3>
-            <p class="text-muted mb-4">Reach out to our team for verified project documentation and capability statements.</p>
-            <a href="contact.php" class="btn btn-primary btn-lg rounded-pill px-5 fw-semibold">Contact Us <i class="fas fa-arrow-right ms-2"></i></a>
+            <p class="mb-4" style="color: #cbd5e1;">Reach out to our team for verified project documentation and capability statements.</p>
+            <a href="contact.php" class="btn btn-future">Contact Us <i class="fas fa-arrow-right"></i></a>
         </div>
     </div>
 </section>
@@ -73,7 +73,7 @@ require_once 'inc/header.php';
 <div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-lg">
         <div class="modal-content border-0 shadow-lg overflow-hidden">
-            <div class="modal-header bg-navy text-white border-0">
+            <div class="modal-header text-white border-0" style="background: #061325;">
                 <h6 class="modal-title text-white fw-semibold" id="imageModalLabel">Credential Preview</h6>
                 <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>

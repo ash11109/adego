@@ -38,7 +38,7 @@ if (is_dir($galleryPath)) {
             <a href="index.php">Home</a> <span>/</span> <span>Gallery</span>
         </div>
         <div>
-            <span class="page-banner-eyebrow">Discover the Highlights</span>
+            <span class="page-banner-eyebrow"><span class="live-dot"></span> Discover the Highlights</span>
         </div>
         <h1 class="mb-3">Project &amp; Field Gallery</h1>
         <p class="lead">A showcase of our GIS, drone mapping, mining surveys, certifications, and fieldwork dedication.</p>
@@ -46,8 +46,8 @@ if (is_dir($galleryPath)) {
 </section>
 
 <!-- Gallery Section -->
-<section class="py-5">
-    <div class="container py-3">
+<section class="section-pad section-soft">
+    <div class="container">
         <?php if (!empty($categories)): ?>
             <!-- Filter Pills -->
             <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
@@ -64,7 +64,7 @@ if (is_dir($galleryPath)) {
                     <div class="gallery-category-section mb-5" data-category="<?= htmlspecialchars($cat['slug']) ?>">
                         <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 pb-3 mb-4 border-bottom">
                             <h3 class="fw-bold mb-0"><?= htmlspecialchars($cat['name']) ?></h3>
-                            <span class="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-2">
+                            <span class="tech-pill-light fw-semibold">
                                 <?= count($cat['images']) ?> Photos
                             </span>
                         </div>
@@ -94,7 +94,7 @@ if (is_dir($galleryPath)) {
 <div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-lg">
         <div class="modal-content border-0 shadow-lg overflow-hidden">
-            <div class="modal-header bg-navy text-white border-0">
+            <div class="modal-header text-white border-0" style="background: #061325;">
                 <h6 class="modal-title text-white fw-semibold" id="imageModalLabel">Gallery Preview</h6>
                 <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>

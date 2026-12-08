@@ -16,29 +16,29 @@ foreach ($job_openings as $job) {
             <a href="index.php">Home</a> <span>/</span> <span>Careers</span>
         </div>
         <div>
-            <span class="page-banner-eyebrow">Join Our Team</span>
+            <span class="page-banner-eyebrow"><span class="live-dot"></span> Join Our Team</span>
         </div>
         <h1 class="mb-3">Careers at ADEGO</h1>
         <p class="lead mb-4">Build your future with us. Explore current openings across field surveying, forestry, statistics, and team leadership.</p>
         <div class="d-inline-flex flex-wrap justify-content-center gap-3">
-            <span class="badge bg-white bg-opacity-10 border border-light border-opacity-25 px-3 py-2 rounded-pill fs-6 fw-normal">
-                <i class="fas fa-briefcase me-2 text-info"></i><?= count($job_openings) ?> Active Roles
+            <span class="hero-telemetry-chip">
+                <i class="fas fa-briefcase text-info"></i> <?= count($job_openings) ?> Active Roles
             </span>
-            <span class="badge bg-white bg-opacity-10 border border-light border-opacity-25 px-3 py-2 rounded-pill fs-6 fw-normal">
-                <i class="fas fa-users me-2 text-info"></i><?= $total_positions ?>+ Total Posts
+            <span class="hero-telemetry-chip">
+                <i class="fas fa-users text-info"></i> <?= $total_positions ?>+ Total Posts
             </span>
         </div>
     </div>
 </section>
 
 <!-- Current Openings -->
-<section class="py-5">
-    <div class="container py-3">
+<section class="section-pad section-white">
+    <div class="container">
         <div class="row justify-content-center text-center mb-5 animatedFadeInUp">
             <div class="col-lg-8">
                 <span class="section-eyebrow">Opportunities</span>
                 <h2 class="section-heading mb-2">Current Openings</h2>
-                <p class="text-muted">Click any position below to inspect qualifications, responsibilities, compensation, and selection process.</p>
+                <p class="text-muted mb-0">Click any role below to inspect qualifications, responsibilities, compensation, and selection process.</p>
             </div>
         </div>
 
@@ -54,9 +54,10 @@ foreach ($job_openings as $job) {
                                     data-bs-toggle="collapse"
                                     data-bs-target="#<?= $collapseId ?>"
                                     aria-expanded="false">
+                                    <span class="font-mono small text-accent me-1"><?= str_pad($index + 1, 2, '0', STR_PAD_LEFT) ?> //</span>
                                     <span class="me-auto"><?= htmlspecialchars($job['title']) ?></span>
                                     <?php if (!empty($job['total_post'])): ?>
-                                        <span class="badge bg-secondary bg-opacity-10 text-dark rounded-pill fw-medium">
+                                        <span class="tech-pill-light">
                                             <?= htmlspecialchars($job['total_post']) ?> Posts
                                         </span>
                                     <?php endif; ?>
@@ -96,7 +97,7 @@ foreach ($job_openings as $job) {
                                     </div>
 
                                     <?php if (!empty($job['qualification'])): ?>
-                                        <h6 class="fw-bold text-primary mb-2"><i class="fas fa-graduation-cap me-2"></i>Qualification</h6>
+                                        <h6 class="fw-bold text-accent mb-2"><i class="fas fa-graduation-cap me-2"></i>Qualification</h6>
                                         <ul class="text-muted mb-3">
                                             <?php foreach ($job['qualification'] as $qual): ?>
                                                 <li><?= htmlspecialchars($qual) ?></li>
@@ -105,7 +106,7 @@ foreach ($job_openings as $job) {
                                     <?php endif; ?>
 
                                     <?php if (!empty($job['responsibilities'])): ?>
-                                        <h6 class="fw-bold text-primary mb-2"><i class="fas fa-tasks me-2"></i>Key Responsibilities</h6>
+                                        <h6 class="fw-bold text-accent mb-2"><i class="fas fa-tasks me-2"></i>Key Responsibilities</h6>
                                         <ul class="text-muted mb-3">
                                             <?php foreach ($job['responsibilities'] as $res): ?>
                                                 <li><?= htmlspecialchars($res) ?></li>
@@ -114,7 +115,7 @@ foreach ($job_openings as $job) {
                                     <?php endif; ?>
 
                                     <?php if (!empty($job['skills'])): ?>
-                                        <h6 class="fw-bold text-primary mb-2"><i class="fas fa-tools me-2"></i>Skills Required</h6>
+                                        <h6 class="fw-bold text-accent mb-2"><i class="fas fa-tools me-2"></i>Skills Required</h6>
                                         <ul class="text-muted mb-4">
                                             <?php foreach ($job['skills'] as $skill): ?>
                                                 <li><?= htmlspecialchars($skill) ?></li>
@@ -123,9 +124,9 @@ foreach ($job_openings as $job) {
                                     <?php endif; ?>
 
                                     <a href="#apply"
-                                        class="btn btn-primary rounded-pill px-4 btn-sm fw-semibold"
+                                        class="btn btn-future btn-sm"
                                         onclick="document.getElementById('position').value='<?= htmlspecialchars($job['title'], ENT_QUOTES) ?>'">
-                                        Apply for this position <i class="fas fa-arrow-right ms-1"></i>
+                                        Apply for this position <i class="fas fa-arrow-right"></i>
                                     </a>
                                 </div>
                             </div>
@@ -138,19 +139,19 @@ foreach ($job_openings as $job) {
 </section>
 
 <!-- Application Form -->
-<section class="py-5 bg-surface" id="apply">
-    <div class="container py-3">
+<section class="section-pad section-soft border-top" id="apply">
+    <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-9">
                 <div class="text-center mb-4">
                     <span class="section-eyebrow">Online Application</span>
-                    <h2 class="section-heading">Apply Now</h2>
-                    <p class="text-muted">Submit your details and upload your resume in PDF format (max 2MB).</p>
+                    <h2 class="section-heading mb-2">Apply Now</h2>
+                    <p class="text-muted mb-0">Submit your details and upload your resume in PDF format (max 2MB).</p>
                 </div>
 
                 <div id="msg"></div>
 
-                <div class="modern-card p-4 p-md-5">
+                <div class="future-card-static p-4 p-md-5 mt-3">
                     <form id="career-application-form" enctype="multipart/form-data" class="row g-3">
                         <div class="col-md-6">
                             <label class="form-label fw-semibold" for="applicant_name">Full Name <span class="text-danger">*</span></label>
@@ -185,8 +186,8 @@ foreach ($job_openings as $job) {
                         </div>
 
                         <div class="col-12 text-center mt-4">
-                            <button type="submit" class="btn btn-primary btn-lg rounded-pill px-5 fw-semibold" id="career-btn">
-                                Submit Application <i class="fas fa-paper-plane ms-2"></i>
+                            <button type="submit" class="btn btn-future px-5 py-3" id="career-btn">
+                                Submit Application <i class="fas fa-paper-plane"></i>
                             </button>
                         </div>
                     </form>
@@ -194,13 +195,13 @@ foreach ($job_openings as $job) {
 
                 <!-- Concern Person Card -->
                 <div class="mt-4 cta-strip p-4 text-center">
-                    <span class="small text-uppercase fw-bold text-primary d-block mb-1">Concern Person</span>
+                    <span class="font-mono small text-uppercase text-info d-block mb-1">Concern Person</span>
                     <h5 class="fw-bold mb-1">Rakesh Kumar Singh</h5>
-                    <p class="text-muted small mb-2">PhD Scholar IIT (ISM) &amp; CEO, ADEGO COMMUNICATION PVT LTD</p>
-                    <div class="d-flex flex-wrap justify-content-center gap-3 fw-semibold">
-                        <a href="tel:+918001100128" class="text-decoration-none text-dark"><i class="fas fa-phone-alt text-primary me-1"></i>8001100128</a>
-                        <span class="text-muted">/</span>
-                        <a href="tel:+917004551533" class="text-decoration-none text-dark"><i class="fas fa-phone-alt text-primary me-1"></i>7004551533</a>
+                    <p class="small mb-2" style="color: #cbd5e1;">PhD Scholar IIT (ISM) &amp; CEO, ADEGO COMMUNICATION PVT LTD</p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3 fw-semibold font-mono">
+                        <a href="tel:+918001100128" class="text-decoration-none text-white"><i class="fas fa-phone-alt text-info me-1"></i>8001100128</a>
+                        <span class="text-info">/</span>
+                        <a href="tel:+917004551533" class="text-decoration-none text-white"><i class="fas fa-phone-alt text-info me-1"></i>7004551533</a>
                     </div>
                 </div>
             </div>

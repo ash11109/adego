@@ -11,7 +11,7 @@ require_once 'inc/header.php';
             <a href="index.php">Home</a> <span>/</span> <span>Contact</span>
         </div>
         <div>
-            <span class="page-banner-eyebrow">May We Help You?</span>
+            <span class="page-banner-eyebrow"><span class="live-dot"></span> May We Help You?</span>
         </div>
         <h1 class="mb-3">Contact Us</h1>
         <p class="lead">Get in touch! We are always here to answer your questions and discuss your project or training requirements.</p>
@@ -19,25 +19,27 @@ require_once 'inc/header.php';
 </section>
 
 <!-- Main Contact Section -->
-<section class="py-5">
-    <div class="container py-3">
-        <div class="row g-5 align-items-stretch">
+<section class="section-pad section-soft">
+    <div class="container">
+        <div class="row g-4 align-items-stretch">
             <div class="col-lg-5 animatedFadeInUp">
-                <div class="modern-card p-4 h-100 d-flex flex-column justify-content-between">
+                <div class="future-card-static p-4 h-100 d-flex flex-column justify-content-between">
                     <div>
-                        <img class="img-fluid rounded-3 w-100 mb-4" src="assets/images/other/contact.png" alt="Contact Adego Communication">
+                        <div class="media-frame mb-4 p-2">
+                            <img class="img-fluid w-100" src="assets/images/other/contact.png" alt="Contact Adego Communication">
+                        </div>
                         <span class="section-eyebrow">Registered Office</span>
                         <h4 class="fw-bold mb-3">Ranchi Headquarters</h4>
-                        <ul class="list-unstyled text-muted d-grid gap-3 mb-4">
+                        <ul class="list-unstyled text-muted d-grid gap-3 mb-0">
                             <li class="d-flex align-items-start gap-3">
-                                <div class="rounded-circle bg-primary bg-opacity-10 text-primary p-2 px-3"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="rounded-3 bg-primary bg-opacity-10 text-accent p-2 px-3 flex-shrink-0"><i class="fas fa-map-marker-alt"></i></div>
                                 <div>
                                     <strong class="d-block text-dark">Address</strong>
                                     Block-A5-3F Sail City, New Pundag, Ranchi, Jharkhand - 834004
                                 </div>
                             </li>
                             <li class="d-flex align-items-start gap-3">
-                                <div class="rounded-circle bg-primary bg-opacity-10 text-primary p-2 px-3"><i class="fas fa-phone-alt"></i></div>
+                                <div class="rounded-3 bg-primary bg-opacity-10 text-accent p-2 px-3 flex-shrink-0"><i class="fas fa-phone-alt"></i></div>
                                 <div>
                                     <strong class="d-block text-dark">Phone</strong>
                                     <a href="tel:+917004551533" class="text-decoration-none text-muted">+91-7004551533</a>,
@@ -45,7 +47,7 @@ require_once 'inc/header.php';
                                 </div>
                             </li>
                             <li class="d-flex align-items-start gap-3">
-                                <div class="rounded-circle bg-primary bg-opacity-10 text-primary p-2 px-3"><i class="fas fa-envelope"></i></div>
+                                <div class="rounded-3 bg-primary bg-opacity-10 text-accent p-2 px-3 flex-shrink-0"><i class="fas fa-envelope"></i></div>
                                 <div>
                                     <strong class="d-block text-dark">Email</strong>
                                     <a href="mailto:adegocommunication@gmail.com" class="text-decoration-none text-muted d-block">adegocommunication@gmail.com</a>
@@ -58,7 +60,7 @@ require_once 'inc/header.php';
             </div>
 
             <div class="col-lg-7 animatedFadeInUp">
-                <div class="modern-card p-4 p-md-5 h-100">
+                <div class="future-card-static p-4 p-md-5 h-100">
                     <span class="section-eyebrow">Send an Enquiry</span>
                     <h3 class="fw-bold mb-2">Write to Us</h3>
                     <p class="text-muted small mb-4">Fill out the form below and our team will respond promptly.</p>
@@ -117,8 +119,8 @@ require_once 'inc/header.php';
                             </div>
                         </div>
                         <div class="col-12 mt-3">
-                            <button type="submit" class="w-100 btn btn-primary btn-lg rounded-pill fw-semibold" id="contact-btn">
-                                Send Message <i class="fas fa-paper-plane ms-2"></i>
+                            <button type="submit" class="w-100 btn btn-future py-3" id="contact-btn">
+                                Send Message <i class="fas fa-paper-plane"></i>
                             </button>
                         </div>
                     </form>
@@ -129,7 +131,7 @@ require_once 'inc/header.php';
 </section>
 
 <!-- Social Media -->
-<section class="py-5 bg-surface">
+<section class="section-pad-sm section-white border-top">
     <div class="container text-center animatedFadeInUp">
         <span class="section-eyebrow">Follow Us</span>
         <h2 class="section-heading mb-4">Connect on Social Media</h2>
